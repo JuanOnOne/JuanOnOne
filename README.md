@@ -2,7 +2,11 @@
 
 **Senior AI / Machine Learning Engineer at CleanSlate Technology Group**
 
-I build AI systems on AWS and DataBricks, and I'm currently as Senior AI/ML Engineer developing various types of solutions for clients like [**this one**](https://www.cleanslatetg.com/how-ai-helped-a-saas-company/). Before that, I built machine learning models for vehicles and aircraft, combining physics, sensor data and feature engineering. 
+[![UC Berkeley – Master of Information and Data Science](https://img.shields.io/badge/UC%20Berkeley-Master%20of%20Information%20and%20Data%20Science-003262)](https://www.ischool.berkeley.edu/programs/mids)
+
+I build production AI systems on AWS and Databricks. At CleanSlate, I work on a serverless platform for a SaaS client that has grown from traditional machine learning to AI workflows, and now building agentic systems. AI-assisted projects reached a 90%+ completion rate, up from 60–70% before ([case study](https://www.cleanslatetg.com/how-ai-helped-a-saas-company/)).
+
+Before that, I built machine learning models for vehicles and aircraft, combining physics, sensor data and feature engineering.
 
 [LinkedIn](https://www.linkedin.com/in/juan-a-ramirez/)
 
