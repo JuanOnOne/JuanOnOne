@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Juan Ramirez
 
-<!--
-**JuanOnOne/JuanOnOne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior AI / Machine Learning Engineer at CleanSlate Technology Group**
 
-Here are some ideas to get you started:
+I build serverless AI systems on AWS, and I'm currently moving a client's solution from an AI workflow to agents on Amazon Bedrock AgentCore. Before that, I built machine learning for vehicles and industrial machines, combining physics, sensor data and feature engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOU@EXAMPLE.COM)
+
+## Expertise
+
+| Area | What I work with |
+| --- | --- |
+| **AI engineering** | Amazon Bedrock AgentCore, Claude, AI agents, AI workflows, serverless on AWS |
+| **Machine learning** | Failure prediction, root cause analysis, supervised and unsupervised models, physics-informed feature engineering, scikit-learn, PyTorch |
+| **IoT and time-series data** | CANape MF4, Kafka, MQTT, Spark, TimescaleDB, PostgreSQL |
+| **MLOps and cloud** | AWS, Databricks, Docker, Datadog |
+
+
+## Certifications
+
+<!-- Databricks badges: use your credentials.databricks.com links -->
+[![Claude Certified Architect – Professional](https://img.shields.io/badge/Claude%20Certified%20Architect-Professional-D97757?logo=claude&logoColor=white)](https://www.credly.com/badges/f1058bfa-a3b8-4cd6-97ba-34f107a427ad)
+[![Claude Certified Architect – Foundations](https://img.shields.io/badge/Claude%20Certified%20Architect-Foundations-D97757?logo=claude&logoColor=white)](https://www.credly.com/badges/f434996e-e7c8-49c8-8b11-5997a24b2ad3)
+[![Databricks Machine Learning – Professional](https://img.shields.io/badge/Databricks%20Machine%20Learning-Professional-FF3621?logo=databricks&logoColor=white)](https://credentials.databricks.com/32fb2c80-f51d-409c-99cd-1ce32daec933#acc.R3iEt0QB)
+[![Databricks Machine Learning – Associate](https://img.shields.io/badge/Databricks%20Machine%20Learning-Associate-FF3621?logo=databricks&logoColor=white)](https://credentials.databricks.com/cccf7847-6fad-4f4e-9967-3d3d9dde8595#acc.BK8lVZDR)
+[![AWS Certified Data Engineer – Associate](https://img.shields.io/badge/AWS%20Certified%20Data%20Engineer-Associate-146EB4)](https://www.credly.com/badges/a427c6bc-0dee-4718-8e55-b4a332dfbd55)
+
+**Next up:** AWS Certified Generative AI Developer – Professional
