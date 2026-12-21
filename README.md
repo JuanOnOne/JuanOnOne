@@ -2,7 +2,7 @@
 
 **Senior AI / Machine Learning Engineer at CleanSlate Technology Group**
 
-I build AI systems on AWS and DataBricks, and I'm currently as Senior AI/ML Engineer developing various types of solutions for clients like [**this one**](https://www.cleanslatetg.com/how-ai-helped-a-saas-company/). Before that, I built machine learning for vehicles and industrial machines, combining physics, sensor data and feature engineering.
+I build AI systems on AWS and DataBricks, and I'm currently as Senior AI/ML Engineer developing various types of solutions for clients like [**this one**](https://www.cleanslatetg.com/how-ai-helped-a-saas-company/). Before that, I built machine learning models for vehicles and aircraft, combining physics, sensor data and feature engineering. 
 
 [LinkedIn](https://www.linkedin.com/in/juan-a-ramirez/)
 
