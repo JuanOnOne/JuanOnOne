@@ -2,7 +2,7 @@
 
 **Senior AI / Machine Learning Engineer at CleanSlate Technology Group**
 
-I build serverless AI systems on AWS, and I'm currently as Senior AI/ML Engineer developing various types of solutions for clients such as this one. Before that, I built machine learning for vehicles and industrial machines, combining physics, sensor data and feature engineering.
+I build serverless AI systems on AWS, and I'm currently as Senior AI/ML Engineer developing various types of solutions for clients such as [**this one**](https://www.cleanslatetg.com/how-ai-helped-a-saas-company/). Before that, I built machine learning for vehicles and industrial machines, combining physics, sensor data and feature engineering.
 
 [LinkedIn](https://www.linkedin.com/in/juan-a-ramirez/)
 
